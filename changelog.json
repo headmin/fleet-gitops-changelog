@@ -1,5 +1,15 @@
 [
   {
+    "sha": "5120a2346fdd1e837c9ff76596ef9d6b2a18af50",
+    "short_sha": "5120a2346f",
+    "author": "Allen Houchins",
+    "message": "Keep retrying the Fleet Desktop.app install after failed attempts (#60891)",
+    "timestamp": "2026-12-04T14:48:41-06:00",
+    "files": [
+      "it-and-security/lib/macos/policies/fleet-desktop-installed.yml"
+    ]
+  },
+  {
     "sha": "84dc16b11c56224600a6d80ab802d4a0b6e5c11e",
     "short_sha": "84dc16b11c",
     "author": "claude[bot]",
