@@ -1,5 +1,17 @@
 [
   {
+    "sha": "82ae7f0b3d19f9da357398c4febd69db347a7c72",
+    "short_sha": "82ae7f0b3d",
+    "author": "Allen Houchins",
+    "message": "Auto-patch iMazing Profile Editor, Suspicious Package, and Windows App on Macs (#60996)",
+    "timestamp": "2026-12-07T00:30:56-06:00",
+    "files": [
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/all/labels/macs-with-fleet-maintained-apps-installed.yml",
+      "it-and-security/lib/macos/policies/patch-fleet-maintained-apps.yml"
+    ]
+  },
+  {
     "sha": "369705e6f4ccc14b9548def40501e3f2509ad0bf",
     "short_sha": "369705e6f4",
     "author": "Allen Houchins",

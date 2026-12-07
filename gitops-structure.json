@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-06T20:00:08Z",
+  "generated": "2026-12-07T06:52:22Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "369705e6f4ccc14b9548def40501e3f2509ad0bf",
-    "short_sha": "369705e6f4",
-    "message": "Bump Linux Claude Desktop patch policy to 18.35363.2 (#60949)",
-    "timestamp": "2026-12-05T20:43:10-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/369705e6f4ccc14b9548def40501e3f2509ad0bf"
+    "sha": "82ae7f0b3d19f9da357398c4febd69db347a7c72",
+    "short_sha": "82ae7f0b3d",
+    "message": "Auto-patch iMazing Profile Editor, Suspicious Package, and Windows App on Macs (#60996)",
+    "timestamp": "2026-12-07T00:30:56-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/82ae7f0b3d19f9da357398c4febd69db347a7c72"
   },
   "fleets": [
     {
