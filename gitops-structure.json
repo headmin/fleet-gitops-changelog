@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-07T06:52:22Z",
+  "generated": "2026-12-08T01:30:32Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "82ae7f0b3d19f9da357398c4febd69db347a7c72",
-    "short_sha": "82ae7f0b3d",
-    "message": "Auto-patch iMazing Profile Editor, Suspicious Package, and Windows App on Macs (#60996)",
-    "timestamp": "2026-12-07T00:30:56-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/82ae7f0b3d19f9da357398c4febd69db347a7c72"
+    "sha": "a932df3bd7c7db62354d351052de7e9f94671afe",
+    "short_sha": "a932df3bd7",
+    "message": "Fix auto-patch for iMazing, Suspicious Package, and Windows App on Macs (#61026)",
+    "timestamp": "2026-12-07T09:23:55-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/a932df3bd7c7db62354d351052de7e9f94671afe"
   },
   "fleets": [
     {

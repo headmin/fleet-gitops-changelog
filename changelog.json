@@ -1,5 +1,15 @@
 [
   {
+    "sha": "a932df3bd7c7db62354d351052de7e9f94671afe",
+    "short_sha": "a932df3bd7",
+    "author": "Allen Houchins",
+    "message": "Fix auto-patch for iMazing, Suspicious Package, and Windows App on Macs (#61026)",
+    "timestamp": "2026-12-07T09:23:55-06:00",
+    "files": [
+      "it-and-security/lib/macos/policies/patch-fleet-maintained-apps.yml"
+    ]
+  },
+  {
     "sha": "82ae7f0b3d19f9da357398c4febd69db347a7c72",
     "short_sha": "82ae7f0b3d",
     "author": "Allen Houchins",
