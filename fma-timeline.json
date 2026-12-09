@@ -1,9 +1,31 @@
 {
-  "generated": "2026-12-09T03:25:15Z",
+  "generated": "2026-12-09T20:09:59Z",
   "source": "https://fmalibrary.com/feed.xml",
   "source_title": "Fleet-maintained apps",
   "count": 500,
   "items": [
+    {
+      "id": "microsoft-dotnet-runtime-10/windows-10.0.15-10.0.16",
+      "title": "Microsoft .NET Runtime 10 10.0.15 \u2192 10.0.16 (Windows)",
+      "event_type": "update",
+      "app": "Microsoft .NET Runtime 10",
+      "platform": "windows",
+      "version_from": "10.0.15",
+      "version_to": "10.0.16",
+      "timestamp": "2026-12-09T10:21:43+00:00",
+      "download_url": "https://download.microsoft.com/download/44e1bccb-1601-465f-9c41-cc3aedfa682f/209d5b43-ff7b-42ad-8186-27ddb217966c/dotnet-runtime-10.0.16-win-x64.exe"
+    },
+    {
+      "id": "microsoft-dotnet-sdk-10/windows-10.0.404-10.0.405",
+      "title": "Microsoft .NET SDK 10 10.0.404 \u2192 10.0.405 (Windows)",
+      "event_type": "update",
+      "app": "Microsoft .NET SDK 10",
+      "platform": "windows",
+      "version_from": "10.0.404",
+      "version_to": "10.0.405",
+      "timestamp": "2026-12-09T10:21:43+00:00",
+      "download_url": "https://download.microsoft.com/download/d871daa4-5ee4-453a-b150-5375c0598960/2545a28a-0af9-4340-b2a6-b48af4523d7e/dotnet-sdk-10.0.405-win-x64.exe"
+    },
     {
       "id": "blender/darwin-5.3.0-5.3.1",
       "title": "Blender 5.3.0 \u2192 5.3.1 (Mac)",
@@ -4218,37 +4240,26 @@
       "download_url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-arm64.zip"
     },
     {
-      "id": "loom/windows-0.388.0-0.389.1",
-      "title": "Loom 0.388.0 \u2192 0.389.1 (Windows)",
+      "id": "microsoft-excel/darwin-16.115-16.115.3",
+      "title": "Microsoft Excel 16.115 \u2192 16.115.3 (Mac)",
       "event_type": "update",
-      "app": "Loom",
+      "app": "Microsoft Excel",
+      "platform": "mac",
+      "version_from": "16.115",
+      "version_to": "16.115.3",
+      "timestamp": "2026-12-04T10:35:47+00:00",
+      "download_url": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Excel_16.115.26112915_Installer.pkg"
+    },
+    {
+      "id": "cursor/windows-3.32.24-3.32.25",
+      "title": "Grok Build 3.32.24 \u2192 3.32.25 (Windows)",
+      "event_type": "update",
+      "app": "Grok Build",
       "platform": "windows",
-      "version_from": "0.388.0",
-      "version_to": "0.389.1",
+      "version_from": "3.32.24",
+      "version_to": "3.32.25",
       "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://cdn.loom.com/desktop-packages/Loom%20Setup%200.389.1.exe"
-    },
-    {
-      "id": "cog-app/darwin-4019-4032",
-      "title": "Cog 4019 \u2192 4032 (Mac)",
-      "event_type": "update",
-      "app": "Cog",
-      "platform": "mac",
-      "version_from": "4019",
-      "version_to": "4032",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://cogcdn.cog.losno.co/Cog-8e8636b4a.zip"
-    },
-    {
-      "id": "wireshark-app/darwin-4.6.10-5.0.0",
-      "title": "Wireshark 4.6.10 \u2192 5.0.0 (Mac)",
-      "event_type": "update",
-      "app": "Wireshark",
-      "platform": "mac",
-      "version_from": "4.6.10",
-      "version_to": "5.0.0",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://www.wireshark.org/download/osx/all-versions/Wireshark%205.0.0.dmg"
+      "download_url": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/win32/x64/system-setup/CursorSetup-x64-3.32.25.exe"
     },
     {
       "id": "raycast/darwin-2.14.1.0-2.15.1.0",
@@ -4271,6 +4282,28 @@
       "version_to": "12.11.2",
       "timestamp": "2026-12-04T10:35:47+00:00",
       "download_url": "https://www.syncovery.com/release/SyncoveryMac12.11.2-Apple.dmg"
+    },
+    {
+      "id": "crashplan/windows-12.1.1.2-12.2.0.135",
+      "title": "CrashPlan 12.1.1.2 \u2192 12.2.0.135 (Windows)",
+      "event_type": "update",
+      "app": "CrashPlan",
+      "platform": "windows",
+      "version_from": "12.1.1.2",
+      "version_to": "12.2.0.135",
+      "timestamp": "2026-12-04T10:35:47+00:00",
+      "download_url": "https://download.crashplan.com/installs/agent/cloud/12.2.0/135/install/CrashPlan_12.2.0_135_Win64.msi"
+    },
+    {
+      "id": "mactracker/darwin-8.3.3-8.4",
+      "title": "Mactracker 8.3.3 \u2192 8.4 (Mac)",
+      "event_type": "update",
+      "app": "Mactracker",
+      "platform": "mac",
+      "version_from": "8.3.3",
+      "version_to": "8.4",
+      "timestamp": "2026-12-04T10:35:47+00:00",
+      "download_url": "https://mactracker.ca/downloads/Mactracker_8.4.zip"
     },
     {
       "id": "spotify/windows-1.3.11.2657.gab535a3f4acc-1.3.12.2781.g1dd5c2566d12",
@@ -4845,15 +4878,15 @@
       "download_url": "https://downloads.claude.ai/releases/win32/arm64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.msix"
     },
     {
-      "id": "cursor/windows-3.32.24-3.32.25",
-      "title": "Grok Build 3.32.24 \u2192 3.32.25 (Windows)",
+      "id": "wireshark-app/darwin-4.6.10-5.0.0",
+      "title": "Wireshark 4.6.10 \u2192 5.0.0 (Mac)",
       "event_type": "update",
-      "app": "Grok Build",
-      "platform": "windows",
-      "version_from": "3.32.24",
-      "version_to": "3.32.25",
+      "app": "Wireshark",
+      "platform": "mac",
+      "version_from": "4.6.10",
+      "version_to": "5.0.0",
       "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/win32/x64/system-setup/CursorSetup-x64-3.32.25.exe"
+      "download_url": "https://www.wireshark.org/download/osx/all-versions/Wireshark%205.0.0.dmg"
     },
     {
       "id": "wispr-flow/windows-1.6.1689-1.6.1710",
@@ -4889,15 +4922,15 @@
       "download_url": "https://www.coconut-flavour.com/downloads/coconutBattery_442_277.zip"
     },
     {
-      "id": "mactracker/darwin-8.3.3-8.4",
-      "title": "Mactracker 8.3.3 \u2192 8.4 (Mac)",
+      "id": "cog-app/darwin-4019-4032",
+      "title": "Cog 4019 \u2192 4032 (Mac)",
       "event_type": "update",
-      "app": "Mactracker",
+      "app": "Cog",
       "platform": "mac",
-      "version_from": "8.3.3",
-      "version_to": "8.4",
+      "version_from": "4019",
+      "version_to": "4032",
       "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://mactracker.ca/downloads/Mactracker_8.4.zip"
+      "download_url": "https://cogcdn.cog.losno.co/Cog-8e8636b4a.zip"
     },
     {
       "id": "read-ai/darwin-1.48.0-1.49.0",
@@ -5063,61 +5096,6 @@
       "version_to": "2026.337",
       "timestamp": "2026-12-04T10:35:47+00:00",
       "download_url": "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.2026.337.dmg"
-    },
-    {
-      "id": "firefox/darwin-161.0-161.0.1",
-      "title": "Mozilla Firefox 161.0 \u2192 161.0.1 (Mac)",
-      "event_type": "update",
-      "app": "Mozilla Firefox",
-      "platform": "mac",
-      "version_from": "161.0",
-      "version_to": "161.0.1",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg"
-    },
-    {
-      "id": "clop/darwin-3.8.1-3.8.3",
-      "title": "Clop 3.8.1 \u2192 3.8.3 (Mac)",
-      "event_type": "update",
-      "app": "Clop",
-      "platform": "mac",
-      "version_from": "3.8.1",
-      "version_to": "3.8.3",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://files.lowtechguys.com/releases/Clop-3.8.3.dmg"
-    },
-    {
-      "id": "intellij-idea/windows-2026.3.0.1-2026.3.1",
-      "title": "IntelliJ IDEA 2026.3.0.1 \u2192 2026.3.1 (Windows)",
-      "event_type": "update",
-      "app": "IntelliJ IDEA",
-      "platform": "windows",
-      "version_from": "2026.3.0.1",
-      "version_to": "2026.3.1",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://download.jetbrains.com/idea/idea-2026.3.1.exe"
-    },
-    {
-      "id": "keeper-password-manager/darwin-18.6.6-18.7.0",
-      "title": "Keeper Password Manager 18.6.6 \u2192 18.7.0 (Mac)",
-      "event_type": "update",
-      "app": "Keeper Password Manager",
-      "platform": "mac",
-      "version_from": "18.6.6",
-      "version_to": "18.7.0",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://keepersecurity.com/desktop_electron/Darwin/KeeperSetup.dmg"
-    },
-    {
-      "id": "spokenly/darwin-2.36.5-2.36.6",
-      "title": "Spokenly 2.36.5 \u2192 2.36.6 (Mac)",
-      "event_type": "update",
-      "app": "Spokenly",
-      "platform": "mac",
-      "version_from": "2.36.5",
-      "version_to": "2.36.6",
-      "timestamp": "2026-12-04T10:35:47+00:00",
-      "download_url": "https://cdn.spokenly.app/releases/macos/Spokenly-2.36.6.dmg"
     },
     {
       "id": "signal/darwin-8.36.0-8.37.0",
@@ -5503,6 +5481,28 @@
       "version_to": "1.6.5",
       "timestamp": "2026-12-04T10:35:47+00:00",
       "download_url": "https://www.seense.com/menubarstats/mxpg/updateapp/mxpg.zip"
+    },
+    {
+      "id": "loom/windows-0.388.0-0.389.1",
+      "title": "Loom 0.388.0 \u2192 0.389.1 (Windows)",
+      "event_type": "update",
+      "app": "Loom",
+      "platform": "windows",
+      "version_from": "0.388.0",
+      "version_to": "0.389.1",
+      "timestamp": "2026-12-04T10:35:47+00:00",
+      "download_url": "https://cdn.loom.com/desktop-packages/Loom%20Setup%200.389.1.exe"
+    },
+    {
+      "id": "loom/darwin-0.388.0-0.389.1",
+      "title": "Loom 0.388.0 \u2192 0.389.1 (Mac)",
+      "event_type": "update",
+      "app": "Loom",
+      "platform": "mac",
+      "version_from": "0.388.0",
+      "version_to": "0.389.1",
+      "timestamp": "2026-12-04T10:35:47+00:00",
+      "download_url": "https://packages.loom.com/desktop-packages/Loom-0.389.1-arm64.dmg"
     }
   ]
 }
