@@ -1,5 +1,47 @@
 [
   {
+    "sha": "4c52707085f5e88b41ba410eebe6c274660cee2f",
+    "short_sha": "4c52707085",
+    "author": "Allen Houchins",
+    "message": "Dogfood: turn off DEX report automations and remove unused DEX reports (#61633)",
+    "timestamp": "2026-12-11T13:21:51-06:00",
+    "files": [
+      "it-and-security/lib/all/reports/dex-queries.yml"
+    ]
+  },
+  {
+    "sha": "ebdafb1d8f4f81808f72193fbdc570e73aa1d668",
+    "short_sha": "ebdafb1d8f",
+    "author": "Allen Houchins",
+    "message": "Dogfood: Okta Verify management attestation config for iOS (#61520)",
+    "timestamp": "2026-12-11T12:40:09-06:00",
+    "files": [
+      "it-and-security/fleets/company-owned-mobile-devices.yml",
+      "it-and-security/fleets/personal-mobile-devices.yml",
+      "it-and-security/lib/ios/managed-app-configurations/okta-verify.xml"
+    ]
+  },
+  {
+    "sha": "5006ea6a15f164f5ce0da4074cc650b2ec94e5c8",
+    "short_sha": "5006ea6a15",
+    "author": "fleetdm-bot",
+    "message": "Add Spot Pointer VPP app to Workstations (#61620)",
+    "timestamp": "2026-12-11T12:19:19-06:00",
+    "files": [
+      "it-and-security/fleets/workstations.yml"
+    ]
+  },
+  {
+    "sha": "b7bc5b3716bca73ee20bfed943ef29dd0c139596",
+    "short_sha": "b7bc5b3716",
+    "author": "Allen Houchins",
+    "message": "Bump Linux Claude Desktop patch policy to 19.9903.1 (#61574)",
+    "timestamp": "2026-12-11T11:13:34-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "8e341a4865a534bf1ba73365b30f6b4241902cf7",
     "short_sha": "8e341a4865",
     "author": "Allen Houchins",
