@@ -1,5 +1,15 @@
 [
   {
+    "sha": "8bc49932b16400c35288cc40c896d53f67f73eac",
+    "short_sha": "8bc49932b1",
+    "author": "Allen Houchins",
+    "message": "Bump Linux OS up-to-date policy: openSUSE Leap 16.0->16.1 (#61698)",
+    "timestamp": "2026-12-13T08:52:20-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/latest-linux.yml"
+    ]
+  },
+  {
     "sha": "4c52707085f5e88b41ba410eebe6c274660cee2f",
     "short_sha": "4c52707085",
     "author": "Allen Houchins",
