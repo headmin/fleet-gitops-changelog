@@ -1,5 +1,49 @@
 [
   {
+    "sha": "b061fc2888fbe9665f447c65287bfcc227ad1c85",
+    "short_sha": "b061fc2888",
+    "author": "Deelan Sabido",
+    "message": "Windows - Add Chrome managed bookmarks & disable ad telemetry (#61921)",
+    "timestamp": "2026-12-15T16:14:35-05:00",
+    "files": [
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/windows/configuration-profiles/Google Chrome managed bookmarks (Windows).xml",
+      "it-and-security/lib/windows/configuration-profiles/Limit ad tracking (Device).xml",
+      "it-and-security/lib/windows/configuration-profiles/Limit ad tracking (User).xml"
+    ]
+  },
+  {
+    "sha": "18354c40253c93f1927eb8ed9330bfae2c9787a1",
+    "short_sha": "18354c4025",
+    "author": "Allen Houchins",
+    "message": "Require latest iOS and iPadOS within 21 days on dogfood mobile fleets (#61891)",
+    "timestamp": "2026-12-15T09:44:15-06:00",
+    "files": [
+      "it-and-security/fleets/company-owned-mobile-devices.yml",
+      "it-and-security/fleets/personal-mobile-devices.yml"
+    ]
+  },
+  {
+    "sha": "41a3ba099d4fcd35812cff25c1248463b6c7251f",
+    "short_sha": "41a3ba099d",
+    "author": "Allen Houchins",
+    "message": "Bump macOS up-to-date policy: 27.2.1->27.3, 26.7.3->26.7.4 (#61886)",
+    "timestamp": "2026-12-15T09:23:35-06:00",
+    "files": [
+      "it-and-security/lib/macos/policies/latest-macos.yml"
+    ]
+  },
+  {
+    "sha": "42968d9cb48b9c97065d256a11ec2a4dbda9dd61",
+    "short_sha": "42968d9cb4",
+    "author": "Allen Houchins",
+    "message": "Bump Linux OS up-to-date policy: AMD 2026.06bvdebian13.1->2026.08bvdebian13.1 (#61881)",
+    "timestamp": "2026-12-15T09:23:09-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/latest-linux.yml"
+    ]
+  },
+  {
     "sha": "8906fb10b01c06731590c3824c0e2f24687e8ad6",
     "short_sha": "8906fb10b0",
     "author": "Sam Pfluger",
