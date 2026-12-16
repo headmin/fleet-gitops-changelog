@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T05:41:07Z",
+  "generated": "2026-12-16T16:49:48Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "b061fc2888fbe9665f447c65287bfcc227ad1c85",
-    "short_sha": "b061fc2888",
-    "message": "Windows - Add Chrome managed bookmarks & disable ad telemetry (#61921)",
-    "timestamp": "2026-12-15T16:14:35-05:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/b061fc2888fbe9665f447c65287bfcc227ad1c85"
+    "sha": "9293aed956fce68760db621222e2f68ea7403e2b",
+    "short_sha": "9293aed956",
+    "message": "Bump Linux Claude Desktop patch policy to 19.28495.1 (#62006)",
+    "timestamp": "2026-12-16T09:10:01-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/9293aed956fce68760db621222e2f68ea7403e2b"
   },
   "fleets": [
     {
