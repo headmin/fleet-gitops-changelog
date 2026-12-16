@@ -1,5 +1,61 @@
 [
   {
+    "sha": "241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f",
+    "short_sha": "241dc2d9ae",
+    "author": "Allen Houchins",
+    "message": "Dogfood: add Jailbreak suspected label (#62122)",
+    "timestamp": "2026-12-16T17:24:11-06:00",
+    "files": [
+      "it-and-security/default.yml",
+      "it-and-security/lib/all/labels/jailbreak-suspected.yml"
+    ]
+  },
+  {
+    "sha": "9c24b2b6980c7bb4fcc1687f9e1f04bfa3ca45c0",
+    "short_sha": "9c24b2b698",
+    "author": "Allen Houchins",
+    "message": "Dogfood: rename Jailbreak status vital to Jailbroken (#62121)",
+    "timestamp": "2026-12-16T17:12:33-06:00",
+    "files": [
+      "it-and-security/default.yml"
+    ]
+  },
+  {
+    "sha": "e7446867d4df9e40eeae49dc4bf1c45b28f8d546",
+    "short_sha": "e7446867d4",
+    "author": "Allen Houchins",
+    "message": "Add Jailbreak status custom host vital to dogfood (#62105)",
+    "timestamp": "2026-12-16T16:03:53-06:00",
+    "files": [
+      "it-and-security/default.yml"
+    ]
+  },
+  {
+    "sha": "8dc66cd15e6cb44598bc94687879def31b6dcacf",
+    "short_sha": "8dc66cd15e",
+    "author": "Harrison Ravazzolo",
+    "message": "Add miso to excluded storage restrictions (#62098)",
+    "timestamp": "2026-12-16T12:50:37-08:00",
+    "files": [
+      "it-and-security/lib/all/labels/macs-excluded-from-external-storage-restrictions.yml"
+    ]
+  },
+  {
+    "sha": "99e36c46ee50ea16ef280e163ce72e54da8ed55e",
+    "short_sha": "99e36c46ee",
+    "author": "Allen Houchins",
+    "message": "Dogfood: report and policy for duplicate app copies, plus guide (#62062)",
+    "timestamp": "2026-12-16T11:59:24-06:00",
+    "files": [
+      "it-and-security/default.yml",
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml",
+      "it-and-security/lib/macos/reports/collect-duplicate-app-copies.yml",
+      "it-and-security/lib/windows/policies/no-duplicate-app-copies.yml",
+      "it-and-security/lib/windows/reports/collect-duplicate-app-copies.yml"
+    ]
+  },
+  {
     "sha": "9293aed956fce68760db621222e2f68ea7403e2b",
     "short_sha": "9293aed956",
     "author": "Allen Houchins",

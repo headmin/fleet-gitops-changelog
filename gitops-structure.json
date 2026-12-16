@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T16:49:48Z",
+  "generated": "2026-12-16T23:51:39Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "9293aed956fce68760db621222e2f68ea7403e2b",
-    "short_sha": "9293aed956",
-    "message": "Bump Linux Claude Desktop patch policy to 19.28495.1 (#62006)",
-    "timestamp": "2026-12-16T09:10:01-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/9293aed956fce68760db621222e2f68ea7403e2b"
+    "sha": "241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f",
+    "short_sha": "241dc2d9ae",
+    "message": "Dogfood: add Jailbreak suspected label (#62122)",
+    "timestamp": "2026-12-16T17:24:11-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f"
   },
   "fleets": [
     {
@@ -141,6 +141,11 @@
           "name": "idp-group-saml-aws-vpn",
           "file": "it-and-security/lib/all/labels/idp-group-saml-aws-vpn.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/all/labels/idp-group-saml-aws-vpn.yml"
+        },
+        {
+          "name": "jailbreak-suspected",
+          "file": "it-and-security/lib/all/labels/jailbreak-suspected.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/all/labels/jailbreak-suspected.yml"
         },
         {
           "name": "keynote-installed",
@@ -832,6 +837,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/macos-minor-update-queued.yml"
         },
         {
+          "name": "no-duplicate-app-copies",
+          "file": "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/no-duplicate-app-copies.yml"
+        },
+        {
           "name": "nudge-removed",
           "file": "it-and-security/lib/macos/policies/nudge-removed.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/nudge-removed.yml"
@@ -882,6 +892,11 @@
           "name": "collect-default-browser",
           "file": "it-and-security/lib/macos/reports/collect-default-browser.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-default-browser.yml"
+        },
+        {
+          "name": "collect-duplicate-app-copies",
+          "file": "it-and-security/lib/macos/reports/collect-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-duplicate-app-copies.yml"
         },
         {
           "name": "collect-macos-27-incompatible-apps",
@@ -1081,6 +1096,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/policies/disk-space-check.yml"
         },
         {
+          "name": "no-duplicate-app-copies",
+          "file": "it-and-security/lib/windows/policies/no-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/policies/no-duplicate-app-copies.yml"
+        },
+        {
           "name": "patch-fleet-maintained-apps",
           "file": "it-and-security/lib/windows/policies/patch-fleet-maintained-apps.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/policies/patch-fleet-maintained-apps.yml"
@@ -1126,6 +1146,11 @@
           "name": "all-x86-hosts",
           "file": "it-and-security/lib/windows/reports/all-x86-hosts.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/reports/all-x86-hosts.yml"
+        },
+        {
+          "name": "collect-duplicate-app-copies",
+          "file": "it-and-security/lib/windows/reports/collect-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/reports/collect-duplicate-app-copies.yml"
         },
         {
           "name": "collect-windows-11-hardware-readiness",
@@ -1198,15 +1223,15 @@
     "configuration_profiles": 46,
     "declaration_profiles": 8,
     "icons": 6,
-    "labels": 27,
-    "policies": 51,
-    "reports": 22,
+    "labels": 28,
+    "policies": 53,
+    "reports": 24,
     "scripts": 33,
     "managed_app_configurations": 1,
     "software": 12,
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 219
+    "total_files": 224
   }
 }
