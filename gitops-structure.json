@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-21T14:33:40Z",
+  "generated": "2026-12-22T00:10:32Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "f8c41f1fbb1bd326b3f6fc603ff42bd214d849cb",
-    "short_sha": "f8c41f1fbb",
-    "message": "Bump Linux Claude Desktop patch policy to 19.39161.4 (#62420)",
-    "timestamp": "2026-12-19T08:34:48-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/f8c41f1fbb1bd326b3f6fc603ff42bd214d849cb"
+    "sha": "08b5f712fb82276a7f0e9786be8afcff74878b7a",
+    "short_sha": "08b5f712fb",
+    "message": "Bump Linux Claude Desktop patch policy to 19.39161.7 (#62518)",
+    "timestamp": "2026-12-21T14:13:20-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/08b5f712fb82276a7f0e9786be8afcff74878b7a"
   },
   "fleets": [
     {
