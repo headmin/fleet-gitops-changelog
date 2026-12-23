@@ -1,5 +1,15 @@
 [
   {
+    "sha": "5ddcf9250420272c2b3751e094183078b459be19",
+    "short_sha": "5ddcf92504",
+    "author": "Allen Houchins",
+    "message": "Bump Linux Claude Desktop patch policy to 19.56994.1 (#62704)",
+    "timestamp": "2026-12-23T08:14:17-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "90d7fa4c25bdbedca7576f90d1b4a5fc478239b4",
     "short_sha": "90d7fa4c25",
     "author": "Allen Houchins",
