@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-24T13:28:04Z",
+  "generated": "2026-12-24T22:35:21Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "3e01fd2b91628ef80e480aa86fe4f8f34b6960fa",
-    "short_sha": "3e01fd2b91",
-    "message": "Dogfood: add Terminal command to duplicate app policy resolution (#62743)",
-    "timestamp": "2026-12-24T02:51:23-03:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/3e01fd2b91628ef80e480aa86fe4f8f34b6960fa"
+    "sha": "873e5d9a83d4eac88a71e6be829a189064966063",
+    "short_sha": "873e5d9a83",
+    "message": "Bump Linux OS up-to-date policy: NixOS 26.05->26.11 (#62780)",
+    "timestamp": "2026-12-24T08:25:14-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/873e5d9a83d4eac88a71e6be829a189064966063"
   },
   "fleets": [
     {

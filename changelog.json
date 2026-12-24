@@ -1,5 +1,15 @@
 [
   {
+    "sha": "873e5d9a83d4eac88a71e6be829a189064966063",
+    "short_sha": "873e5d9a83",
+    "author": "Allen Houchins",
+    "message": "Bump Linux OS up-to-date policy: NixOS 26.05->26.11 (#62780)",
+    "timestamp": "2026-12-24T08:25:14-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/latest-linux.yml"
+    ]
+  },
+  {
     "sha": "3e01fd2b91628ef80e480aa86fe4f8f34b6960fa",
     "short_sha": "3e01fd2b91",
     "author": "Lucas Manuel Rodriguez",
