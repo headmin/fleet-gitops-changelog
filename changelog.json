@@ -1,5 +1,16 @@
 [
   {
+    "sha": "3e01fd2b91628ef80e480aa86fe4f8f34b6960fa",
+    "short_sha": "3e01fd2b91",
+    "author": "Lucas Manuel Rodriguez",
+    "message": "Dogfood: add Terminal command to duplicate app policy resolution (#62743)",
+    "timestamp": "2026-12-24T02:51:23-03:00",
+    "files": [
+      "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml",
+      "it-and-security/lib/windows/policies/no-duplicate-app-copies.yml"
+    ]
+  },
+  {
     "sha": "5ddcf9250420272c2b3751e094183078b459be19",
     "short_sha": "5ddcf92504",
     "author": "Allen Houchins",

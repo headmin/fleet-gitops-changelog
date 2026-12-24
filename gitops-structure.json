@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-24T05:18:32Z",
+  "generated": "2026-12-24T13:28:04Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "5ddcf9250420272c2b3751e094183078b459be19",
-    "short_sha": "5ddcf92504",
-    "message": "Bump Linux Claude Desktop patch policy to 19.56994.1 (#62704)",
-    "timestamp": "2026-12-23T08:14:17-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/5ddcf9250420272c2b3751e094183078b459be19"
+    "sha": "3e01fd2b91628ef80e480aa86fe4f8f34b6960fa",
+    "short_sha": "3e01fd2b91",
+    "message": "Dogfood: add Terminal command to duplicate app policy resolution (#62743)",
+    "timestamp": "2026-12-24T02:51:23-03:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/3e01fd2b91628ef80e480aa86fe4f8f34b6960fa"
   },
   "fleets": [
     {
