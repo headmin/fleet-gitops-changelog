@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-25T13:16:47Z",
+  "generated": "2026-12-25T22:34:47Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "873e5d9a83d4eac88a71e6be829a189064966063",
-    "short_sha": "873e5d9a83",
-    "message": "Bump Linux OS up-to-date policy: NixOS 26.05->26.11 (#62780)",
-    "timestamp": "2026-12-24T08:25:14-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/873e5d9a83d4eac88a71e6be829a189064966063"
+    "sha": "a0680c2086137a0c95070387e5fe4f45e5d75724",
+    "short_sha": "a0680c2086",
+    "message": "Dogfood: ask for the password overnight macOS updates need (#62801)",
+    "timestamp": "2026-12-25T14:25:29-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/a0680c2086137a0c95070387e5fe4f45e5d75724"
   },
   "fleets": [
     {
@@ -857,6 +857,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/macos-minor-update-queued.yml"
         },
         {
+          "name": "macos-update-needs-password",
+          "file": "it-and-security/lib/macos/policies/macos-update-needs-password.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/macos-update-needs-password.yml"
+        },
+        {
           "name": "no-duplicate-app-copies",
           "file": "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/no-duplicate-app-copies.yml"
@@ -929,6 +934,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-macos-compatibility-data.yml"
         },
         {
+          "name": "collect-overnight-macos-update-status",
+          "file": "it-and-security/lib/macos/reports/collect-overnight-macos-update-status.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-overnight-macos-update-status.yml"
+        },
+        {
           "name": "collect-safari-browser-extensions",
           "file": "it-and-security/lib/macos/reports/collect-safari-browser-extensions.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-safari-browser-extensions.yml"
@@ -989,6 +999,11 @@
           "name": "remove-emudhra-roots-macos-system",
           "file": "it-and-security/lib/macos/scripts/remove-emudhra-roots-macos-system.sh",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/scripts/remove-emudhra-roots-macos-system.sh"
+        },
+        {
+          "name": "require-password-for-macos-update",
+          "file": "it-and-security/lib/macos/scripts/require-password-for-macos-update.sh",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/scripts/require-password-for-macos-update.sh"
         },
         {
           "name": "uninstall-fleetd-macos",
@@ -1244,14 +1259,14 @@
     "declaration_profiles": 8,
     "icons": 6,
     "labels": 29,
-    "policies": 55,
-    "reports": 24,
-    "scripts": 33,
+    "policies": 56,
+    "reports": 25,
+    "scripts": 34,
     "managed_app_configurations": 1,
     "software": 12,
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 228
+    "total_files": 231
   }
 }

@@ -1,5 +1,28 @@
 [
   {
+    "sha": "a0680c2086137a0c95070387e5fe4f45e5d75724",
+    "short_sha": "a0680c2086",
+    "author": "Allen Houchins",
+    "message": "Dogfood: ask for the password overnight macOS updates need (#62801)",
+    "timestamp": "2026-12-25T14:25:29-06:00",
+    "files": [
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/macos/policies/macos-update-needs-password.yml",
+      "it-and-security/lib/macos/reports/collect-overnight-macos-update-status.yml",
+      "it-and-security/lib/macos/scripts/require-password-for-macos-update.sh"
+    ]
+  },
+  {
+    "sha": "d8465dfcfdb2ef7fcda8a7d780e4c3525a32408d",
+    "short_sha": "d8465dfcfd",
+    "author": "Allen Houchins",
+    "message": "Bump Linux Claude Desktop patch policy to 20.3155.1 (#62816)",
+    "timestamp": "2026-12-25T12:34:39-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "873e5d9a83d4eac88a71e6be829a189064966063",
     "short_sha": "873e5d9a83",
     "author": "Allen Houchins",
