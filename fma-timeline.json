@@ -1,9 +1,31 @@
 {
-  "generated": "2026-12-26T21:30:35Z",
+  "generated": "2026-12-27T04:48:27Z",
   "source": "https://fmalibrary.com/feed.xml",
   "source_title": "Fleet-maintained apps",
   "count": 500,
   "items": [
+    {
+      "id": "soundanchor/darwin-1.9.4-1.9.6",
+      "title": "SoundAnchor 1.9.4 \u2192 1.9.6 (Mac)",
+      "event_type": "update",
+      "app": "SoundAnchor",
+      "platform": "mac",
+      "version_from": "1.9.4",
+      "version_to": "1.9.6",
+      "timestamp": "2026-12-26T21:33:12+00:00",
+      "download_url": "https://cdn.kopiro.me/soundanchor/soundanchor-1.9.6.dmg"
+    },
+    {
+      "id": "cra/darwin-1.0.4-1.0.5",
+      "title": "Cra 1.0.4 \u2192 1.0.5 (Mac)",
+      "event_type": "update",
+      "app": "Cra",
+      "platform": "mac",
+      "version_from": "1.0.4",
+      "version_to": "1.0.5",
+      "timestamp": "2026-12-26T21:33:12+00:00",
+      "download_url": "https://github.com/VictorKildahl/cra/releases/download/v1.0.5/Cra.dmg"
+    },
     {
       "id": "t3-code/darwin-0.1.17-0.1.18",
       "title": "T3 Code 0.1.17 \u2192 0.1.18 (Mac)",
@@ -5439,6 +5461,17 @@
       "download_url": "https://www.koingosw.com/products/macpilot/download/macpilot.dmg"
     },
     {
+      "id": "melodics/darwin-5.1.1-5.1.24",
+      "title": "Melodics 5.1.1 \u2192 5.1.24 (Mac)",
+      "event_type": "update",
+      "app": "Melodics",
+      "platform": "mac",
+      "version_from": "5.1.1",
+      "version_to": "5.1.24",
+      "timestamp": "2026-12-18T14:50:09+00:00",
+      "download_url": "https://web-cdn.melodics.com/download/34186C89-6B91-49BA-AB58-EBB43B7A0405.zip"
+    },
+    {
       "id": "intellij-idea-arm64/windows-2026.3.1-2026.3.2",
       "title": "IntelliJ IDEA (ARM64) 2026.3.1 \u2192 2026.3.2 (Windows)",
       "event_type": "update",
@@ -5448,28 +5481,6 @@
       "version_to": "2026.3.2",
       "timestamp": "2026-12-18T14:50:09+00:00",
       "download_url": "https://download.jetbrains.com/idea/idea-2026.3.2-aarch64.exe"
-    },
-    {
-      "id": "figma/darwin-126.12.8-126.13.7",
-      "title": "Figma 126.12.8 \u2192 126.13.7 (Mac)",
-      "event_type": "update",
-      "app": "Figma",
-      "platform": "mac",
-      "version_from": "126.12.8",
-      "version_to": "126.13.7",
-      "timestamp": "2026-12-18T14:50:09+00:00",
-      "download_url": "https://desktop.figma.com/mac-arm/Figma-126.13.7.zip"
-    },
-    {
-      "id": "intellij-idea/windows-2026.3.1-2026.3.2",
-      "title": "IntelliJ IDEA 2026.3.1 \u2192 2026.3.2 (Windows)",
-      "event_type": "update",
-      "app": "IntelliJ IDEA",
-      "platform": "windows",
-      "version_from": "2026.3.1",
-      "version_to": "2026.3.2",
-      "timestamp": "2026-12-18T14:50:09+00:00",
-      "download_url": "https://download.jetbrains.com/idea/idea-2026.3.2.exe"
     },
     {
       "id": "pycharm/windows-2026.3.1-2026.3.2",
@@ -5483,26 +5494,15 @@
       "download_url": "https://download.jetbrains.com/python/pycharm-2026.3.2.exe"
     },
     {
-      "id": "melodics/darwin-5.1.1-5.1.24",
-      "title": "Melodics 5.1.1 \u2192 5.1.24 (Mac)",
+      "id": "intellij-idea/windows-2026.3.1-2026.3.2",
+      "title": "IntelliJ IDEA 2026.3.1 \u2192 2026.3.2 (Windows)",
       "event_type": "update",
-      "app": "Melodics",
-      "platform": "mac",
-      "version_from": "5.1.1",
-      "version_to": "5.1.24",
-      "timestamp": "2026-12-18T14:50:09+00:00",
-      "download_url": "https://web-cdn.melodics.com/download/34186C89-6B91-49BA-AB58-EBB43B7A0405.zip"
-    },
-    {
-      "id": "microsoft-edge/windows-156.0.4314.58-159.0.4402.70",
-      "title": "Microsoft Edge 156.0.4314.58 \u2192 159.0.4402.70 (Windows)",
-      "event_type": "update",
-      "app": "Microsoft Edge",
+      "app": "IntelliJ IDEA",
       "platform": "windows",
-      "version_from": "156.0.4314.58",
-      "version_to": "159.0.4402.70",
+      "version_from": "2026.3.1",
+      "version_to": "2026.3.2",
       "timestamp": "2026-12-18T14:50:09+00:00",
-      "download_url": "https://download.microsoft.com/download/95817642-04c6-4382-ac01-c00310522ce2/MicrosoftEdgeEnterpriseX64.msi"
+      "download_url": "https://download.jetbrains.com/idea/idea-2026.3.2.exe"
     }
   ]
 }
