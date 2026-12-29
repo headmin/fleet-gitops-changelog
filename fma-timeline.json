@@ -1,9 +1,86 @@
 {
-  "generated": "2026-12-28T15:49:54Z",
+  "generated": "2026-12-29T01:34:21Z",
   "source": "https://fmalibrary.com/feed.xml",
   "source_title": "Fleet-maintained apps",
   "count": 500,
   "items": [
+    {
+      "id": "clockify/windows-2.4.6-2.4.7",
+      "title": "Clockify Desktop 2.4.6 \u2192 2.4.7 (Windows)",
+      "event_type": "update",
+      "app": "Clockify Desktop",
+      "platform": "windows",
+      "version_from": "2.4.6",
+      "version_to": "2.4.7",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://clockify.me/downloads/clockify-setup.msi"
+    },
+    {
+      "id": "netbird-app/windows-0.86.0-0.86.1",
+      "title": "NetBird 0.86.0 \u2192 0.86.1 (Windows)",
+      "event_type": "update",
+      "app": "NetBird",
+      "platform": "windows",
+      "version_from": "0.86.0",
+      "version_to": "0.86.1",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://github.com/netbirdio/netbird/releases/download/v0.86.1/netbird_installer_0.86.1_windows_amd64.msi"
+    },
+    {
+      "id": "cursor-arm64/windows-3.36.4-3.36.16",
+      "title": "Grok Build (ARM64) 3.36.4 \u2192 3.36.16 (Windows)",
+      "event_type": "update",
+      "app": "Grok Build (ARM64)",
+      "platform": "windows",
+      "version_from": "3.36.4",
+      "version_to": "3.36.16",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://downloads.cursor.com/production/8e1f540a5e4b70ab51906d5d002d36fe642e5d47/win32/arm64/system-setup/CursorSetup-arm64-3.36.16.exe"
+    },
+    {
+      "id": "zoom-rooms/windows-7.2.7-7.3.0",
+      "title": "Zoom Rooms 7.2.7 \u2192 7.3.0 (Windows)",
+      "event_type": "update",
+      "app": "Zoom Rooms",
+      "platform": "windows",
+      "version_from": "7.2.7",
+      "version_to": "7.3.0",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://cdn.zoom.us/prod/7.3.0.8998/x64/zoomrooms-7.3.0.8998-x64.msi"
+    },
+    {
+      "id": "cursor/windows-3.36.4-3.36.16",
+      "title": "Grok Build 3.36.4 \u2192 3.36.16 (Windows)",
+      "event_type": "update",
+      "app": "Grok Build",
+      "platform": "windows",
+      "version_from": "3.36.4",
+      "version_to": "3.36.16",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://downloads.cursor.com/production/8e1f540a5e4b70ab51906d5d002d36fe642e5d47/win32/x64/system-setup/CursorSetup-x64-3.36.16.exe"
+    },
+    {
+      "id": "tableplus/windows-27.6.0-27.6.2",
+      "title": "TablePlus 27.6.0 \u2192 27.6.2 (Windows)",
+      "event_type": "update",
+      "app": "TablePlus",
+      "platform": "windows",
+      "version_from": "27.6.0",
+      "version_to": "27.6.2",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://files.tableplus.com/windows/27.6.2/TablePlusSetup.exe"
+    },
+    {
+      "id": "superset/darwin-2.0.25-2.1.0",
+      "title": "Superset 2.0.25 \u2192 2.1.0 (Mac)",
+      "event_type": "update",
+      "app": "Superset",
+      "platform": "mac",
+      "version_from": "2.0.25",
+      "version_to": "2.1.0",
+      "timestamp": "2026-12-28T18:43:16+00:00",
+      "download_url": "https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.1.0/Paradev-arm64.dmg"
+    },
     {
       "id": "clipy/darwin-1.4.2-2.0.0",
       "title": "Clipy 1.4.2 \u2192 2.0.0 (Mac)",
@@ -4493,26 +4570,26 @@
       "download_url": "https://builds.superwhisper.com/v3.9.1/superwhisper.zip"
     },
     {
-      "id": "qemu/windows-11.1.0-11.2.0",
-      "title": "QEMU 11.1.0 \u2192 11.2.0 (Windows)",
+      "id": "marked-app/darwin-3.2.46-3.2.47",
+      "title": "Marked 3.2.46 \u2192 3.2.47 (Mac)",
       "event_type": "update",
-      "app": "QEMU",
-      "platform": "windows",
-      "version_from": "11.1.0",
-      "version_to": "11.2.0",
+      "app": "Marked",
+      "platform": "mac",
+      "version_from": "3.2.46",
+      "version_to": "3.2.47",
       "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://qemu.weilnetz.de/w64/2026/qemu-w64-setup-20261218.exe"
+      "download_url": "https://updates.markedapp.com/updates/Marked%203.2.47-1275.zip"
     },
     {
-      "id": "langflow/windows-1.13.1-1.14.0",
-      "title": "Langflow 1.13.1 \u2192 1.14.0 (Windows)",
+      "id": "dropbox/darwin-283.4.6223-283.4.6250",
+      "title": "Dropbox 283.4.6223 \u2192 283.4.6250 (Mac)",
       "event_type": "update",
-      "app": "Langflow",
-      "platform": "windows",
-      "version_from": "1.13.1",
-      "version_to": "1.14.0",
+      "app": "Dropbox",
+      "platform": "mac",
+      "version_from": "283.4.6223",
+      "version_to": "283.4.6250",
       "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://github.com/langflow-ai/langflow/releases/download/v1.14.0/Langflow_1.14.0_x64_en-US.msi"
+      "download_url": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20283.4.6250.arm64.dmg"
     },
     {
       "id": "tableau-desktop/windows-26.3.3010-26.3.3487",
@@ -5098,15 +5175,15 @@
       "download_url": "https://github.com/anomalyco/hex/releases/download/v3.9.1/hex-3.9.1-macos-arm64.dmg"
     },
     {
-      "id": "superhuman-docs/darwin-1.0.35-1.0.38",
-      "title": "Superhuman Docs 1.0.35 \u2192 1.0.38 (Mac)",
+      "id": "langflow/windows-1.13.1-1.14.0",
+      "title": "Langflow 1.13.1 \u2192 1.14.0 (Windows)",
       "event_type": "update",
-      "app": "Superhuman Docs",
-      "platform": "mac",
-      "version_from": "1.0.35",
-      "version_to": "1.0.38",
+      "app": "Langflow",
+      "platform": "windows",
+      "version_from": "1.13.1",
+      "version_to": "1.14.0",
       "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://docs-desktop.superhuman.com/releases/Superhuman-Docs-1.0.38-universal.dmg"
+      "download_url": "https://github.com/langflow-ai/langflow/releases/download/v1.14.0/Langflow_1.14.0_x64_en-US.msi"
     },
     {
       "id": "antigravity/darwin-2.41.3-2.42.0",
@@ -5318,6 +5395,39 @@
       "download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.macos-universal.dmg"
     },
     {
+      "id": "imageglass-arm64/windows-10.0.906.0-10.1.0.1221",
+      "title": "ImageGlass (ARM64) 10.0.906.0 \u2192 10.1.0.1221 (Windows)",
+      "event_type": "update",
+      "app": "ImageGlass (ARM64)",
+      "platform": "windows",
+      "version_from": "10.0.906.0",
+      "version_to": "10.1.0.1221",
+      "timestamp": "2026-12-20T01:45:13+00:00",
+      "download_url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix"
+    },
+    {
+      "id": "superhuman-docs/darwin-1.0.35-1.0.38",
+      "title": "Superhuman Docs 1.0.35 \u2192 1.0.38 (Mac)",
+      "event_type": "update",
+      "app": "Superhuman Docs",
+      "platform": "mac",
+      "version_from": "1.0.35",
+      "version_to": "1.0.38",
+      "timestamp": "2026-12-20T01:45:13+00:00",
+      "download_url": "https://docs-desktop.superhuman.com/releases/Superhuman-Docs-1.0.38-universal.dmg"
+    },
+    {
+      "id": "aws-cli/windows-2.44.3-2.44.5",
+      "title": "AWS Command Line Interface v2 2.44.3 \u2192 2.44.5 (Windows)",
+      "event_type": "update",
+      "app": "AWS Command Line Interface v2",
+      "platform": "windows",
+      "version_from": "2.44.3",
+      "version_to": "2.44.5",
+      "timestamp": "2026-12-20T01:45:13+00:00",
+      "download_url": "https://awscli.amazonaws.com/AWSCLIV2-2.44.5.msi"
+    },
+    {
       "id": "mixxx/windows-2.5.6-2.5.7",
       "title": "Mixxx 2.5.6 \u2192 2.5.7 (Windows)",
       "event_type": "update",
@@ -5329,15 +5439,15 @@
       "download_url": "https://downloads.mixxx.org/releases/2.5.7/mixxx-2.5.7-win64.msi"
     },
     {
-      "id": "imageglass-arm64/windows-10.0.906.0-10.1.0.1221",
-      "title": "ImageGlass (ARM64) 10.0.906.0 \u2192 10.1.0.1221 (Windows)",
+      "id": "qemu/windows-11.1.0-11.2.0",
+      "title": "QEMU 11.1.0 \u2192 11.2.0 (Windows)",
       "event_type": "update",
-      "app": "ImageGlass (ARM64)",
+      "app": "QEMU",
       "platform": "windows",
-      "version_from": "10.0.906.0",
-      "version_to": "10.1.0.1221",
+      "version_from": "11.1.0",
+      "version_to": "11.2.0",
       "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix"
+      "download_url": "https://qemu.weilnetz.de/w64/2026/qemu-w64-setup-20261218.exe"
     },
     {
       "id": "activitywatch/windows-0.14.3-0.14.4",
@@ -5373,114 +5483,15 @@
       "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCodeSetup-arm64-1.151.1.exe"
     },
     {
-      "id": "aws-cli/windows-2.44.3-2.44.5",
-      "title": "AWS Command Line Interface v2 2.44.3 \u2192 2.44.5 (Windows)",
+      "id": "t3-code/darwin-0.1.16-0.1.17",
+      "title": "T3 Code 0.1.16 \u2192 0.1.17 (Mac)",
       "event_type": "update",
-      "app": "AWS Command Line Interface v2",
-      "platform": "windows",
-      "version_from": "2.44.3",
-      "version_to": "2.44.5",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://awscli.amazonaws.com/AWSCLIV2-2.44.5.msi"
-    },
-    {
-      "id": "granola/windows-7.971.2-7.971.4",
-      "title": "Granola 7.971.2 \u2192 7.971.4 (Windows)",
-      "event_type": "update",
-      "app": "Granola",
-      "platform": "windows",
-      "version_from": "7.971.2",
-      "version_to": "7.971.4",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://dr2v7l5emb758.cloudfront.net/7.971.4/Granola-7.971.4-win-x64.exe"
-    },
-    {
-      "id": "dropbox/darwin-283.4.6223-283.4.6250",
-      "title": "Dropbox 283.4.6223 \u2192 283.4.6250 (Mac)",
-      "event_type": "update",
-      "app": "Dropbox",
+      "app": "T3 Code",
       "platform": "mac",
-      "version_from": "283.4.6223",
-      "version_to": "283.4.6250",
+      "version_from": "0.1.16",
+      "version_to": "0.1.17",
       "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20283.4.6250.arm64.dmg"
-    },
-    {
-      "id": "3dxware-10/windows-10.9.16.13-10.9.17.19",
-      "title": "3Dconnexion 3DxWare 10 10.9.16.13 \u2192 10.9.17.19 (Windows)",
-      "event_type": "update",
-      "app": "3Dconnexion 3DxWare 10",
-      "platform": "windows",
-      "version_from": "10.9.16.13",
-      "version_to": "10.9.17.19",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://download.3dconnexion.com/drivers/win/10-9-17_12AA15F0/3DxWare64_v10-9-17_b19.exe"
-    },
-    {
-      "id": "ollama/windows-0.40.23-0.40.24",
-      "title": "Ollama 0.40.23 \u2192 0.40.24 (Windows)",
-      "event_type": "update",
-      "app": "Ollama",
-      "platform": "windows",
-      "version_from": "0.40.23",
-      "version_to": "0.40.24",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://github.com/ollama/ollama/releases/download/v0.40.24/OllamaSetup.exe"
-    },
-    {
-      "id": "discord/windows-1.0.9274-1.0.9275",
-      "title": "Discord 1.0.9274 \u2192 1.0.9275 (Windows)",
-      "event_type": "update",
-      "app": "Discord",
-      "platform": "windows",
-      "version_from": "1.0.9274",
-      "version_to": "1.0.9275",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/DiscordSetup.exe"
-    },
-    {
-      "id": "openvpn-connect/windows-3.9.0-3.9.1",
-      "title": "OpenVPN Connect 3.9.0 \u2192 3.9.1 (Windows)",
-      "event_type": "update",
-      "app": "OpenVPN Connect",
-      "platform": "windows",
-      "version_from": "3.9.0",
-      "version_to": "3.9.1",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://packages.openvpn.net/connect/v3/openvpn-connect-3.9.1.5153_signed.msi"
-    },
-    {
-      "id": "certify-the-web/windows-7.5.1-7.5.3",
-      "title": "Certify The Web 7.5.1 \u2192 7.5.3 (Windows)",
-      "event_type": "update",
-      "app": "Certify The Web",
-      "platform": "windows",
-      "version_from": "7.5.1",
-      "version_to": "7.5.3",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://downloads.certifytheweb.com/release/7.5.3.0/certify-ccm-windows-x64-7.5.3.0.exe"
-    },
-    {
-      "id": "paseo/darwin-0.21.6-0.22.0",
-      "title": "Paseo 0.21.6 \u2192 0.22.0 (Mac)",
-      "event_type": "update",
-      "app": "Paseo",
-      "platform": "mac",
-      "version_from": "0.21.6",
-      "version_to": "0.22.0",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://github.com/getpaseo/paseo/releases/download/v0.22.0/Paseo-0.22.0-arm64.dmg"
-    },
-    {
-      "id": "marked-app/darwin-3.2.46-3.2.47",
-      "title": "Marked 3.2.46 \u2192 3.2.47 (Mac)",
-      "event_type": "update",
-      "app": "Marked",
-      "platform": "mac",
-      "version_from": "3.2.46",
-      "version_to": "3.2.47",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://updates.markedapp.com/updates/Marked%203.2.47-1275.zip"
+      "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.dmg"
     },
     {
       "id": "claude-arm64/windows-19.9903.1-19.28495.1",
@@ -5492,17 +5503,6 @@
       "version_to": "19.28495.1",
       "timestamp": "2026-12-20T01:45:13+00:00",
       "download_url": "https://downloads.claude.ai/releases/win32/arm64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix"
-    },
-    {
-      "id": "t3-code/darwin-0.1.16-0.1.17",
-      "title": "T3 Code 0.1.16 \u2192 0.1.17 (Mac)",
-      "event_type": "update",
-      "app": "T3 Code",
-      "platform": "mac",
-      "version_from": "0.1.16",
-      "version_to": "0.1.17",
-      "timestamp": "2026-12-20T01:45:13+00:00",
-      "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.dmg"
     }
   ]
 }
