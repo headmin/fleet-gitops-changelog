@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-30T13:49:30Z",
+  "generated": "2026-12-30T23:22:54Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "a0680c2086137a0c95070387e5fe4f45e5d75724",
-    "short_sha": "a0680c2086",
-    "message": "Dogfood: ask for the password overnight macOS updates need (#62801)",
-    "timestamp": "2026-12-25T14:25:29-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/a0680c2086137a0c95070387e5fe4f45e5d75724"
+    "sha": "24004e9805626ba7161b08ea1ea460e4695a1f67",
+    "short_sha": "24004e9805",
+    "message": "Bump Linux Claude Desktop patch policy to 20.10192.1 (#63100)",
+    "timestamp": "2026-12-30T12:29:37-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/24004e9805626ba7161b08ea1ea460e4695a1f67"
   },
   "fleets": [
     {
