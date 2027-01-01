@@ -1,5 +1,15 @@
 [
   {
+    "sha": "bae99bca929d628ef075bee27e66f9dab7458361",
+    "short_sha": "bae99bca92",
+    "author": "Allen Houchins",
+    "message": "Bump Linux Claude Desktop patch policy to 20.12914.0 (#63213)",
+    "timestamp": "2026-12-31T20:55:09-06:00",
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "24004e9805626ba7161b08ea1ea460e4695a1f67",
     "short_sha": "24004e9805",
     "author": "Allen Houchins",
