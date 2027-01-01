@@ -1,9 +1,86 @@
 {
-  "generated": "2027-01-01T05:49:54Z",
+  "generated": "2027-01-01T14:40:48Z",
   "source": "https://fmalibrary.com/feed.xml",
   "source_title": "Fleet-maintained apps",
   "count": 500,
   "items": [
+    {
+      "id": "foobar2000/windows-2.26.5-2.26.6",
+      "title": "foobar2000 2.26.5 \u2192 2.26.6 (Windows)",
+      "event_type": "update",
+      "app": "foobar2000",
+      "platform": "windows",
+      "version_from": "2.26.5",
+      "version_to": "2.26.6",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.6.exe"
+    },
+    {
+      "id": "warp/darwin-0.2026.12.16.08.18.00-0.2026.12.30.08.15.01",
+      "title": "Warp 0.2026.12.16.08.18.00 \u2192 0.2026.12.30.08.15.01 (Mac)",
+      "event_type": "update",
+      "app": "Warp",
+      "platform": "mac",
+      "version_from": "0.2026.12.16.08.18.00",
+      "version_to": "0.2026.12.30.08.15.01",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://releases.warp.dev/stable/v0.2026.12.30.08.15.stable_01/Warp.dmg"
+    },
+    {
+      "id": "lenovo-commercial-vantage/windows--20.2606.24.0",
+      "title": "New App: Lenovo Commercial Vantage 20.2606.24.0 (Windows)",
+      "event_type": "added",
+      "app": "Lenovo Commercial Vantage",
+      "platform": "windows",
+      "version_from": null,
+      "version_to": "20.2606.24.0",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://download.lenovo.com/pccbbs/thinkvantage_en/metroapps/Vantage/LenovoCommercialVantage_20.2606.24.0.20260917014203.zip"
+    },
+    {
+      "id": "netron/darwin-9.4.2-9.4.3",
+      "title": "Netron 9.4.2 \u2192 9.4.3 (Mac)",
+      "event_type": "update",
+      "app": "Netron",
+      "platform": "mac",
+      "version_from": "9.4.2",
+      "version_to": "9.4.3",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://github.com/lutzroeder/netron/releases/download/v9.4.3/Netron-9.4.3-mac.zip"
+    },
+    {
+      "id": "popclip/darwin-2026.11-2026.12",
+      "title": "PopClip 2026.11 \u2192 2026.12 (Mac)",
+      "event_type": "update",
+      "app": "PopClip",
+      "platform": "mac",
+      "version_from": "2026.11",
+      "version_to": "2026.12",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://pilotmoon.com/downloads/PopClip-2026.12.zip"
+    },
+    {
+      "id": "betterdisplay/darwin-5.4.2-5.4.3",
+      "title": "BetterDisplay 5.4.2 \u2192 5.4.3 (Mac)",
+      "event_type": "update",
+      "app": "BetterDisplay",
+      "platform": "mac",
+      "version_from": "5.4.2",
+      "version_to": "5.4.3",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://github.com/waydabber/BetterDisplay/releases/download/v5.4.3/BetterDisplay-v5.4.3.dmg"
+    },
+    {
+      "id": "claude/darwin-20.10192.1-20.12914.0",
+      "title": "Claude 20.10192.1 \u2192 20.12914.0 (Mac)",
+      "event_type": "update",
+      "app": "Claude",
+      "platform": "mac",
+      "version_from": "20.10192.1",
+      "version_to": "20.12914.0",
+      "timestamp": "2027-01-01T07:56:56+00:00",
+      "download_url": "https://downloads.claude.ai/releases/darwin/universal/20.12914.0/Claude-c0a659259ee1fa5e00247be63d1a97ab0588ab31.zip"
+    },
     {
       "id": "fork/darwin-2.70.2-2.73.0",
       "title": "Fork 2.70.2 \u2192 2.73.0 (Mac)",
@@ -4273,6 +4350,17 @@
       "download_url": "https://www.perplexity.ai/rest/browser/download?channel=stable&amp;platform=mac_arm64"
     },
     {
+      "id": "zoom/windows-7.2.51704-7.3.55563",
+      "title": "Zoom 7.2.51704 \u2192 7.3.55563 (Windows)",
+      "event_type": "update",
+      "app": "Zoom",
+      "platform": "windows",
+      "version_from": "7.2.51704",
+      "version_to": "7.3.55563",
+      "timestamp": "2026-12-22T23:43:38+00:00",
+      "download_url": "https://zoom.us/client/7.3.0.55563/ZoomInstallerFull.msi?archType=x64"
+    },
+    {
       "id": "proton-mail/darwin-1.16.1-1.17.0",
       "title": "Proton Mail 1.16.1 \u2192 1.17.0 (Mac)",
       "event_type": "update",
@@ -4812,125 +4900,26 @@
       "download_url": "https://cdn.teleport.dev/teleport-19.1.0.pkg"
     },
     {
-      "id": "zoom/windows-7.2.51704-7.3.55563",
-      "title": "Zoom 7.2.51704 \u2192 7.3.55563 (Windows)",
+      "id": "krisp/darwin-3.20.9-3.21.4",
+      "title": "Krisp 3.20.9 \u2192 3.21.4 (Mac)",
       "event_type": "update",
-      "app": "Zoom",
-      "platform": "windows",
-      "version_from": "7.2.51704",
-      "version_to": "7.3.55563",
-      "timestamp": "2026-12-22T23:43:38+00:00",
-      "download_url": "https://zoom.us/client/7.3.0.55563/ZoomInstallerFull.msi?archType=x64"
-    },
-    {
-      "id": "darktable/windows-5.6.2-5.8.0",
-      "title": "darktable 5.6.2 \u2192 5.8.0 (Windows)",
-      "event_type": "update",
-      "app": "darktable",
-      "platform": "windows",
-      "version_from": "5.6.2",
-      "version_to": "5.8.0",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe"
-    },
-    {
-      "id": "squash/darwin-4.0.9-4.0.10",
-      "title": "squash 4.0.9 \u2192 4.0.10 (Mac)",
-      "event_type": "update",
-      "app": "squash",
+      "app": "Krisp",
       "platform": "mac",
-      "version_from": "4.0.9",
-      "version_to": "4.0.10",
+      "version_from": "3.20.9",
+      "version_to": "3.21.4",
       "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://dl.devant-cdn.io/v1/app/4ad73d1f-7ab7-4f7f-b9df-8d2d906ef718/Squash-1140.zip/Squash.zip"
+      "download_url": "https://cdn.krisp.ai/mp/mn/3.21/mac/Krisp_3.21.4_arm64.pkg"
     },
     {
-      "id": "firefox/darwin-162.0.1-162.0.2",
-      "title": "Mozilla Firefox 162.0.1 \u2192 162.0.2 (Mac)",
-      "event_type": "update",
-      "app": "Mozilla Firefox",
+      "id": "cra/darwin--1.0.2",
+      "title": "New App: Cra 1.0.2 (Mac)",
+      "event_type": "added",
+      "app": "Cra",
       "platform": "mac",
-      "version_from": "162.0.1",
-      "version_to": "162.0.2",
+      "version_from": null,
+      "version_to": "1.0.2",
       "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/mac/en-US/Firefox%20162.0.2.dmg"
-    },
-    {
-      "id": "claude/windows-19.28495.1-19.39161.4",
-      "title": "Claude 19.28495.1 \u2192 19.39161.4 (Windows)",
-      "event_type": "update",
-      "app": "Claude",
-      "platform": "windows",
-      "version_from": "19.28495.1",
-      "version_to": "19.39161.4",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://downloads.claude.ai/releases/win32/x64/19.39161.4/Claude-bdcc341237f0c18e7a65968e2f60a781969860d6.msix"
-    },
-    {
-      "id": "proton-mail-bridge/windows-3.27.2-3.27.3",
-      "title": "Proton Mail Bridge 3.27.2 \u2192 3.27.3 (Windows)",
-      "event_type": "update",
-      "app": "Proton Mail Bridge",
-      "platform": "windows",
-      "version_from": "3.27.2",
-      "version_to": "3.27.3",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://github.com/ProtonMail/proton-bridge/releases/download/v3.27.3/Bridge-Installer.exe"
-    },
-    {
-      "id": "browserstacklocal/windows-3.7.8-3.7.9",
-      "title": "BrowserStackLocal 3.7.8 \u2192 3.7.9 (Windows)",
-      "event_type": "update",
-      "app": "BrowserStackLocal",
-      "platform": "windows",
-      "version_from": "3.7.8",
-      "version_to": "3.7.9",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://www.browserstack.com/local-testing/downloads/native-app/BrowserStackLocal.msi"
-    },
-    {
-      "id": "quarto/windows-1.11.9-1.11.10",
-      "title": "Quarto 1.11.9 \u2192 1.11.10 (Windows)",
-      "event_type": "update",
-      "app": "Quarto",
-      "platform": "windows",
-      "version_from": "1.11.9",
-      "version_to": "1.11.10",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.10/quarto-1.11.10-win.msi"
-    },
-    {
-      "id": "claude-arm64/windows-19.28495.1-19.39161.4",
-      "title": "Claude (ARM64) 19.28495.1 \u2192 19.39161.4 (Windows)",
-      "event_type": "update",
-      "app": "Claude (ARM64)",
-      "platform": "windows",
-      "version_from": "19.28495.1",
-      "version_to": "19.39161.4",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://downloads.claude.ai/releases/win32/arm64/19.39161.4/Claude-bdcc341237f0c18e7a65968e2f60a781969860d6.msix"
-    },
-    {
-      "id": "netnewswire/darwin-7.4-7.4.1",
-      "title": "NetNewsWire 7.4 \u2192 7.4.1 (Mac)",
-      "event_type": "update",
-      "app": "NetNewsWire",
-      "platform": "mac",
-      "version_from": "7.4",
-      "version_to": "7.4.1",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://github.com/Ranchero-Software/NetNewsWire/releases/download/mac-7.4.1/NetNewsWire7.4.1.zip"
-    },
-    {
-      "id": "arc/windows-1.136.0.599-1.137.0.971",
-      "title": "Arc 1.136.0.599 \u2192 1.137.0.971 (Windows)",
-      "event_type": "update",
-      "app": "Arc",
-      "platform": "windows",
-      "version_from": "1.136.0.599",
-      "version_to": "1.137.0.971",
-      "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://releases.arc.net/windows/prod/1.137.0.971/Arc.x64.msix"
+      "download_url": "https://github.com/VictorKildahl/cra/releases/download/v1.0.2/Cra.dmg"
     },
     {
       "id": "cog-app/darwin-4079-4084",
@@ -4975,6 +4964,39 @@
       "version_to": "2.36.13",
       "timestamp": "2026-12-22T11:08:56+00:00",
       "download_url": "https://cdn.spokenly.app/releases/macos/Spokenly-2.36.13.dmg"
+    },
+    {
+      "id": "squash/darwin-4.0.9-4.0.10",
+      "title": "squash 4.0.9 \u2192 4.0.10 (Mac)",
+      "event_type": "update",
+      "app": "squash",
+      "platform": "mac",
+      "version_from": "4.0.9",
+      "version_to": "4.0.10",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://dl.devant-cdn.io/v1/app/4ad73d1f-7ab7-4f7f-b9df-8d2d906ef718/Squash-1140.zip/Squash.zip"
+    },
+    {
+      "id": "firefox/darwin-162.0.1-162.0.2",
+      "title": "Mozilla Firefox 162.0.1 \u2192 162.0.2 (Mac)",
+      "event_type": "update",
+      "app": "Mozilla Firefox",
+      "platform": "mac",
+      "version_from": "162.0.1",
+      "version_to": "162.0.2",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/mac/en-US/Firefox%20162.0.2.dmg"
+    },
+    {
+      "id": "claude/windows-19.28495.1-19.39161.4",
+      "title": "Claude 19.28495.1 \u2192 19.39161.4 (Windows)",
+      "event_type": "update",
+      "app": "Claude",
+      "platform": "windows",
+      "version_from": "19.28495.1",
+      "version_to": "19.39161.4",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://downloads.claude.ai/releases/win32/x64/19.39161.4/Claude-bdcc341237f0c18e7a65968e2f60a781969860d6.msix"
     },
     {
       "id": "freelens/windows-2.1.0-2.2.0",
@@ -5153,6 +5175,17 @@
       "download_url": "https://github.com/mockoon/mockoon/releases/download/v9.12.0/mockoon.setup.9.12.0.arm64.dmg"
     },
     {
+      "id": "arc/windows-1.136.0.599-1.137.0.971",
+      "title": "Arc 1.136.0.599 \u2192 1.137.0.971 (Windows)",
+      "event_type": "update",
+      "app": "Arc",
+      "platform": "windows",
+      "version_from": "1.136.0.599",
+      "version_to": "1.137.0.971",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://releases.arc.net/windows/prod/1.137.0.971/Arc.x64.msix"
+    },
+    {
       "id": "vivaldi/windows-8.3.4191.59-8.3.4191.64",
       "title": "Vivaldi 8.3.4191.59 \u2192 8.3.4191.64 (Windows)",
       "event_type": "update",
@@ -5164,15 +5197,15 @@
       "download_url": "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.64.x64.exe"
     },
     {
-      "id": "cra/darwin--1.0.2",
-      "title": "New App: Cra 1.0.2 (Mac)",
-      "event_type": "added",
-      "app": "Cra",
+      "id": "netnewswire/darwin-7.4-7.4.1",
+      "title": "NetNewsWire 7.4 \u2192 7.4.1 (Mac)",
+      "event_type": "update",
+      "app": "NetNewsWire",
       "platform": "mac",
-      "version_from": null,
-      "version_to": "1.0.2",
+      "version_from": "7.4",
+      "version_to": "7.4.1",
       "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://github.com/VictorKildahl/cra/releases/download/v1.0.2/Cra.dmg"
+      "download_url": "https://github.com/Ranchero-Software/NetNewsWire/releases/download/mac-7.4.1/NetNewsWire7.4.1.zip"
     },
     {
       "id": "teleport-connect/darwin-19.0.3-19.1.0",
@@ -5417,92 +5450,59 @@
       "download_url": "https://manytricks.com/download/_do_not_hotlink_/moom462.dmg"
     },
     {
-      "id": "krisp/darwin-3.20.9-3.21.4",
-      "title": "Krisp 3.20.9 \u2192 3.21.4 (Mac)",
+      "id": "darktable/windows-5.6.2-5.8.0",
+      "title": "darktable 5.6.2 \u2192 5.8.0 (Windows)",
       "event_type": "update",
-      "app": "Krisp",
-      "platform": "mac",
-      "version_from": "3.20.9",
-      "version_to": "3.21.4",
+      "app": "darktable",
+      "platform": "windows",
+      "version_from": "5.6.2",
+      "version_to": "5.8.0",
       "timestamp": "2026-12-22T11:08:56+00:00",
-      "download_url": "https://cdn.krisp.ai/mp/mn/3.21/mac/Krisp_3.21.4_arm64.pkg"
+      "download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe"
     },
     {
-      "id": "joplin/darwin-3.7.24-3.7.27",
-      "title": "Joplin 3.7.24 \u2192 3.7.27 (Mac)",
+      "id": "proton-mail-bridge/windows-3.27.2-3.27.3",
+      "title": "Proton Mail Bridge 3.27.2 \u2192 3.27.3 (Windows)",
       "event_type": "update",
-      "app": "Joplin",
-      "platform": "mac",
-      "version_from": "3.7.24",
-      "version_to": "3.7.27",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.DMG"
+      "app": "Proton Mail Bridge",
+      "platform": "windows",
+      "version_from": "3.27.2",
+      "version_to": "3.27.3",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://github.com/ProtonMail/proton-bridge/releases/download/v3.27.3/Bridge-Installer.exe"
     },
     {
-      "id": "franz/darwin-6.13.0-6.13.1",
-      "title": "Franz 6.13.0 \u2192 6.13.1 (Mac)",
+      "id": "browserstacklocal/windows-3.7.8-3.7.9",
+      "title": "BrowserStackLocal 3.7.8 \u2192 3.7.9 (Windows)",
       "event_type": "update",
-      "app": "Franz",
-      "platform": "mac",
-      "version_from": "6.13.0",
-      "version_to": "6.13.1",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://github.com/meetfranz/franz-6/releases/download/v6.13.1/Franz-arm64.dmg"
+      "app": "BrowserStackLocal",
+      "platform": "windows",
+      "version_from": "3.7.8",
+      "version_to": "3.7.9",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://www.browserstack.com/local-testing/downloads/native-app/BrowserStackLocal.msi"
     },
     {
-      "id": "syncovery/darwin-12.12.1-12.12.4",
-      "title": "Syncovery 12.12.1 \u2192 12.12.4 (Mac)",
+      "id": "quarto/windows-1.11.9-1.11.10",
+      "title": "Quarto 1.11.9 \u2192 1.11.10 (Windows)",
       "event_type": "update",
-      "app": "Syncovery",
-      "platform": "mac",
-      "version_from": "12.12.1",
-      "version_to": "12.12.4",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://www.syncovery.com/release/SyncoveryMac12.12.4-Apple.dmg"
+      "app": "Quarto",
+      "platform": "windows",
+      "version_from": "1.11.9",
+      "version_to": "1.11.10",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.10/quarto-1.11.10-win.msi"
     },
     {
-      "id": "grok-bot/darwin-1.13.1-1.14.0",
-      "title": "Grok Bot 1.13.1 \u2192 1.14.0 (Mac)",
+      "id": "claude-arm64/windows-19.28495.1-19.39161.4",
+      "title": "Claude (ARM64) 19.28495.1 \u2192 19.39161.4 (Windows)",
       "event_type": "update",
-      "app": "Grok Bot",
-      "platform": "mac",
-      "version_from": "1.13.1",
-      "version_to": "1.14.0",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.14.0/Grok_Bot_1.14.0.dmg"
-    },
-    {
-      "id": "loom/darwin-2.0.85-2.0.88",
-      "title": "Loom 2.0.85 \u2192 2.0.88 (Mac)",
-      "event_type": "update",
-      "app": "Loom",
-      "platform": "mac",
-      "version_from": "2.0.85",
-      "version_to": "2.0.88",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://packages.loom.com/mac/Loom-2.0.88.zip"
-    },
-    {
-      "id": "cherry-studio/darwin-2.2.8-2.2.9",
-      "title": "Cherry Studio 2.2.8 \u2192 2.2.9 (Mac)",
-      "event_type": "update",
-      "app": "Cherry Studio",
-      "platform": "mac",
-      "version_from": "2.2.8",
-      "version_to": "2.2.9",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-arm64.dmg"
-    },
-    {
-      "id": "plugdata/darwin-0.9.3-0.9.4",
-      "title": "PlugData 0.9.3 \u2192 0.9.4 (Mac)",
-      "event_type": "update",
-      "app": "PlugData",
-      "platform": "mac",
-      "version_from": "0.9.3",
-      "version_to": "0.9.4",
-      "timestamp": "2026-12-21T12:45:36+00:00",
-      "download_url": "https://github.com/plugdata-team/plugdata/releases/download/v0.9.4/plugdata-macOS-Universal.pkg"
+      "app": "Claude (ARM64)",
+      "platform": "windows",
+      "version_from": "19.28495.1",
+      "version_to": "19.39161.4",
+      "timestamp": "2026-12-22T11:08:56+00:00",
+      "download_url": "https://downloads.claude.ai/releases/win32/arm64/19.39161.4/Claude-bdcc341237f0c18e7a65968e2f60a781969860d6.msix"
     }
   ]
 }
